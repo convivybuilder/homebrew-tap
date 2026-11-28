@@ -1,8 +1,8 @@
 class Builder < Formula
   desc "Build software with a crew of AI agents"
   homepage "https://convivybuilder.org"
-  url "https://github.com/convivybuilder/shipwright/archive/refs/tags/v0.8.0.tar.gz"
-  sha256 "6e6b6183246ec3baebcbf4ebef5d3b6b18ede36691ab7b0f6ce10f412359b11f"
+  url "https://github.com/convivybuilder/shipwright/archive/refs/tags/v0.8.1.tar.gz"
+  sha256 "cc3ad96d452f9b6a5ebe4e03555a7582b27463eea1046ed7781adc0381037927"
   license "Apache-2.0"
 
   depends_on "python@3.11"
